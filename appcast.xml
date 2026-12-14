@@ -3,5 +3,15 @@
   <channel>
     <title>FactuMac</title>
     <!-- ITEMS -->
+    <item>
+      <title>FactuMac 0.5.0</title>
+      <pubDate>Mon, 14 Dec 2026 19:45:41 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/stephgauthier56/FactuMac-releases/releases/tag/v0.5.0</sparkle:releaseNotesLink>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/stephgauthier56/FactuMac-releases/releases/download/v0.5.0/FactuMac-0.5.0.dmg" type="application/octet-stream" sparkle:edSignature="MmVpf6QKWcdFiIYyzyxYQVWlhgewmMFwTkUNc6bloDqn0YW5Y7nfV5b8NO/pGlPihMIVfC7gYTQlJTvtVMhQAQ==" length="5470328"/>
+    </item>
   </channel>
 </rss>
