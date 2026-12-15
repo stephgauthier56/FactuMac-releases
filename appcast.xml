@@ -4,6 +4,16 @@
     <title>FactuMac</title>
     <!-- ITEMS -->
     <item>
+      <title>FactuMac 0.7.0</title>
+      <pubDate>Tue, 15 Dec 2026 19:52:07 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/stephgauthier56/FactuMac-releases/releases/tag/v0.7.0</sparkle:releaseNotesLink>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/stephgauthier56/FactuMac-releases/releases/download/v0.7.0/FactuMac-0.7.0.dmg" type="application/octet-stream" sparkle:edSignature="ZiHhQnseuhW3/nlHXh+HRPbEd3jb/lUmg7rKP06BT2qe0oCIgfKa2jZ2si74fhLioJmMopYaknkimBpYGU/nDw==" length="6771855"/>
+    </item>
+    <item>
       <title>FactuMac 0.6.0</title>
       <pubDate>Tue, 15 Dec 2026 07:51:27 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
