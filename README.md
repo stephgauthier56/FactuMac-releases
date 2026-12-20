@@ -2,9 +2,9 @@
 
 Application macOS de facturation pour une micro-entreprise en prestations de services libérales (BNC), en franchise de TVA : clients retrouvés par SIRET, devis, factures, acomptes et avoirs, encaissements, livre de recettes et préparation de la déclaration URSSAF. Les données restent sur votre Mac.
 
-**[Télécharger la dernière version](https://github.com/stephgauthier56/FactuMac-releases/releases)** (DMG et notice) · macOS 15 ou plus récent, Apple Silicon ou Intel
+**[Télécharger la dernière version](https://github.com/stephgauthier56/FactuMac-releases/releases/latest)** (DMG et notice) · macOS 15 ou plus récent, Apple Silicon ou Intel
 
-FactuMac est en pré-version et n'est pas encore signée par un certificat Apple Developer ID : macOS bloque la première ouverture. La notice explique comment l'autoriser.
+FactuMac 1.0.0 est la première version stable. L'application n'est pas encore signée par un certificat Apple Developer ID : macOS bloque la première ouverture. La notice explique comment l'autoriser.
 
 ## Captures d'écran
 
