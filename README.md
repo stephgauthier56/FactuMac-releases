@@ -1,6 +1,6 @@
 # FactuMac
 
-Application macOS de facturation pour les micro-entreprises en franchise de TVA : prestations libérales (BNC), prestations commerciales ou artisanales (BIC), vente de marchandises, ou plusieurs activités à la fois. Vos données restent sur votre Mac.
+Application macOS de facturation pour les micro-entreprises en franchise de TVA : prestations libérales (BNC), prestations commerciales ou artisanales (BIC), vente de marchandises, ou plusieurs activités à la fois. Vos données restent sur votre Mac, sauf celles transmises à Stripe ou à Super PDP si vous les activez.
 
 **[Télécharger la dernière version](https://github.com/stephgauthier56/FactuMac-releases/releases/latest)** (DMG et notice) · macOS 15 ou plus récent, Apple Silicon ou Intel
 
