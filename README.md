@@ -1,10 +1,31 @@
 # FactuMac
 
-Application macOS de facturation pour une micro-entreprise en prestations de services libérales (BNC), en franchise de TVA : clients retrouvés par SIRET, devis, factures, acomptes et avoirs, encaissements, livre de recettes et préparation de la déclaration URSSAF. Les données restent sur votre Mac.
+Application macOS de facturation pour les micro-entreprises en franchise de TVA : prestations libérales (BNC), prestations commerciales ou artisanales (BIC), vente de marchandises, ou plusieurs activités à la fois. Vos données restent sur votre Mac.
 
 **[Télécharger la dernière version](https://github.com/stephgauthier56/FactuMac-releases/releases/latest)** (DMG et notice) · macOS 15 ou plus récent, Apple Silicon ou Intel
 
-FactuMac 1.0.0 est la première version stable. L'application n'est pas encore signée par un certificat Apple Developer ID : macOS bloque la première ouverture. La notice explique comment l'autoriser.
+L'application n'est pas encore signée par un certificat Apple Developer ID : macOS bloque la première ouverture. La notice explique comment l'autoriser.
+
+## Ce que fait FactuMac
+
+- **Devis et factures** : clients retrouvés par SIRET, acomptes, soldes, avoirs et débours, avec votre logo et vos couleurs.
+- **Factures récurrentes** : le brouillon d'un forfait mensuel ou d'un hébergement annuel est préparé à la bonne date. Vous le vérifiez, puis vous l'émettez.
+- **Encaissements** : import d'un relevé bancaire (OFX ou CSV), relances suivies, livre de recettes.
+- **Achats** : registre des achats avec justificatifs, refacturation au client.
+- **URSSAF et seuils** : chiffre d'affaires à déclarer et cotisations estimées pour chaque activité, alertes sur la franchise de TVA et le plafond micro.
+- **Facture électronique** : PDF Factur-X à l'émission et, en option, envoi automatique à la plateforme agréée Super PDP, suivi des statuts et réception des factures fournisseurs.
+- **Paiement par carte**, en option : lien et QR code Stripe sur les factures, paiements pointés automatiquement.
+- **Dossier comptable** annuel, sauvegarde automatique quotidienne et plusieurs bases.
+
+Stripe et Super PDP demandent chacun un compte et facturent leurs propres frais. Tout le reste fonctionne sans eux.
+
+### Limites actuelles
+
+- Le passage à la TVA n'est pas géré.
+- Les ventes aux particuliers et aux clients étrangers ne sont pas encore transmises à la plateforme agréée (e-reporting).
+- L'ACRE, la Cipav et les meublés de tourisme ont d'autres taux, à saisir à la main.
+
+Le détail de chaque version est dans les [notes de version](https://github.com/stephgauthier56/FactuMac-releases/releases).
 
 ## Captures d'écran
 
