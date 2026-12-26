@@ -37,6 +37,12 @@ Toutes les données affichées sont fictives.
 ### Facture et son PDF Factur-X
 ![Facture de solde avec acompte déduit et débours](captures/2-facture.png)
 
+### Factures récurrentes
+![Factures récurrentes : client, rythme, prochaine date et montant](captures/5-factures-recurrentes.png)
+
+### Import d'un relevé bancaire
+![Import d'un relevé : virements reçus et factures proposées, à valider](captures/6-releve-bancaire.png)
+
 ### Livre de recettes
 ![Livre de recettes de l'année avec totaux par mois](captures/3-livre-de-recettes.png)
 
